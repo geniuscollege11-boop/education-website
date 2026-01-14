@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexible Education Support</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Flexible Education for a Stronger Future</h1>
+  <p>Complete your 10th, 12th or Degree without leaving your job or responsibilities.</p>
+  <a href="#contact" class="btn">Enquire Now</a>
+</header>
+
+<section class="section">
+  <h2>Who This Is For</h2>
+  <ul>
+    <li>Students who failed or discontinued 10th or 12th</li>
+    <li>Working professionals seeking degree qualifications</li>
+    <li>Homemakers restarting their education</li>
+    <li>Career switchers and upgraders</li>
+  </ul>
+</section>
+
+<section class="section gray">
+  <h2>Programs Offered</h2>
+  <div class="cards">
+    <div class="card">10th – Secondary</div>
+    <div class="card">12th – Senior Secondary</div>
+    <div class="card">Undergraduate Degrees</div>
+    <div class="card">Postgraduate Programs</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>How It Works</h2>
+  <ol>
+    <li>Submit enquiry</li>
+    <li>Receive counselling</li>
+    <li>Choose program</li>
+    <li>Complete admission</li>
+    <li>Start learning</li>
+  </ol>
+</section>
+
+<section class="section gray" id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 WhatsApp: 9538339626</p>
+  <p>📍 Karnataka | Serving India & UAE</p>
+  <a href="https://wa.me/919538339626" class="btn">Chat on WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 Flexible Education Support Services</p>
+</footer>
+
+</body>
+</html>
